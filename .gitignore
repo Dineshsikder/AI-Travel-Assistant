@@ -8,11 +8,24 @@
 venv/
 env/
 
-# Python caches
+# Python caches and build artifacts
 __pycache__/
 *.py[cod]
+*.pyo
+*.pyd
 .pytest_cache/
 .mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Notebook / local tool metadata
+.ipynb_checkpoints/
+.python-version
 
 # Editor / OS files
 .vscode/
